@@ -29,7 +29,7 @@ export default function RegisterForm() {
           data: {
             full_name: fullName.trim(),
           },
-          emailRedirectTo: `${window.location.origin}/auth/callback?next=/discover`,
+          emailRedirectTo: `${window.location.origin}/auth/callback?next=/`,
         },
       });
 

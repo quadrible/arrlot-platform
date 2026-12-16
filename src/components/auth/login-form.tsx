@@ -29,7 +29,7 @@ export default function LoginForm() {
         throw loginError;
       }
 
-      window.location.href = "/discover";
+      window.location.href = "/";
     } catch {
       setError("Unable to sign in. Check your email and password.");
     } finally {
